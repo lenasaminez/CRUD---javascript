@@ -1,0 +1,6 @@
+# ignorando o envio a pasta node_modules
+node_modules/
+
+# Ignorando os arquivos 
+# no formato .json
+*.json

@@ -1,0 +1,18 @@
+Principais comandos básicos do Git
+
+1)Configurando nome do usuário
+git config --global user.name nome-do-seu-usuario
+
+2)Configurando email do usuario
+git config --global user.email email-do-seu-usuario
+
+3) verificar o usuario configurado
+git config user.name
+
+4) verificar o usuario configurado
+git config user.email
+
+5) Iniciar um repositório
+git init 
+
+6)
